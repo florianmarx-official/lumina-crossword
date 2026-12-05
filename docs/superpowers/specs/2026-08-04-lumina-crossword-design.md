@@ -290,7 +290,7 @@ LuminaCrossword/
 └── docs/superpowers/specs/
 ```
 
-Mirror patterns from `C:\Users\flori\LuminaSudoku` for Gradle, signing, Firebase optional apply, and Play upload scripts.
+Mirror patterns from `<LuminaSudoku>` for Gradle, signing, Firebase optional apply, and Play upload scripts.
 
 ---
 

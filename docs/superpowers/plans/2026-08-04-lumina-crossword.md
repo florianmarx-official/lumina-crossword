@@ -9,8 +9,8 @@
 **Tech Stack:** Kotlin 2.2+, AGP 9.x, Compose Material 3, KMP shared, kotlinx.serialization, DataStore, Firebase Auth/Firestore, Credential Manager, Play Games v2, JUnit for shared tests.
 
 **Spec:** `docs/superpowers/specs/2026-08-04-lumina-crossword-design.md`  
-**Root:** `C:\Users\flori\LuminaCrossword`  
-**Reference apps:** `C:\Users\flori\LuminaSudoku`, `C:\Users\flori\AndroidStudioProjects\PingPong`
+**Root:** `<project-root>`  
+**Reference apps:** `<LuminaSudoku>`, `<LuminaPingPong>`
 
 ---
 
@@ -266,9 +266,9 @@ dependencies {
 - [ ] **Step 6: Copy wrapper & smoke-build**
 
 ```bat
-cd C:\Users\flori\LuminaCrossword
-copy /Y C:\Users\flori\LuminaSudoku\gradlew.bat .
-xcopy /E /I /Y C:\Users\flori\LuminaSudoku\gradle\wrapper gradle\wrapper
+cd <project-root>
+copy /Y <LuminaSudoku>\gradlew.bat .
+xcopy /E /I /Y <LuminaSudoku>\gradle\wrapper gradle\wrapper
 set JAVA_HOME=C:\Program Files\Android\Android Studio1\jbr
 gradlew.bat :shared:compileDebugKotlinAndroid :app:assembleDebug
 ```
