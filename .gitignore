@@ -1,0 +1,19 @@
+# Git
+.superpowers/
+.gradle/
+**/build/
+local.properties
+keystore.properties
+*.jks
+google-services.json
+play/play-service-account.json
+play/node_modules/
+.idea/
+*.iml
+
+.worktrees/
+
+.env
+*.keystore
+key.properties
+*credentials*.json
